@@ -1,10 +1,11 @@
 # Install Strike
 
-[Download Strike.apk](https://github.com/UnrealSalty/Strike/releases/latest) · [Strike Connect for phones](https://strikebyd.com/pair) · [Website](https://strikebyd.com) · [Back to Strike](../README.md)
+[Download Strike.apk](https://strikebyd.com/download) · [Install guide on the website](https://strikebyd.com/install) · [Website](https://strikebyd.com) · [Back to Strike](../README.md)
 
 This guide installs the official APK through an authorized ADB connection to the
 car's head unit. It works from Windows, macOS, Linux, or an Android phone with a
-network-capable ADB client.
+network-capable ADB client. The [website's install guide](https://strikebyd.com/install) and the
+[installation video](https://www.youtube.com/watch?v=lWXKXK3n7y0) walk through the same steps.
 
 ## Before you start
 
@@ -12,8 +13,9 @@ network-capable ADB client.
 - Strike needs Android 9 or newer, 64-bit ARM, compatible cameras and ignition
   readings, and authorized local ADB on port **5555**. See [compatibility](../README.md#compatibility).
 - Put the car and your computer or Android phone on the same network.
-- Download **Strike.apk** from the [latest release](https://github.com/UnrealSalty/Strike/releases/latest).
-  Choose the APK asset, not GitHub's source-code ZIP or TAR archive.
+- Download **Strike.apk** from the [download page](https://strikebyd.com/download) or the
+  [latest release](https://github.com/UnrealSalty/Strike/releases/latest). On GitHub, choose the
+  APK asset, not the source-code ZIP or TAR archive.
 
 **ADB access must already be enabled on the head unit.** Installing Strike does
 not unlock it. If access is locked, see [Strike's ADB access help](https://strikebyd.com/unlock).
@@ -93,43 +95,42 @@ only when the device is authorized and installation reports **`Success`**.
 
 ## Set up your first recording
 
-The screenshots preview Strike 1.0. In v0.8, **Services** is named **Daemons**.
-
 1. Open **Strike** on the car and grant its storage and microphone permissions.
    Microphone permission alone does not start audio recording; **Cabin audio**
    is controlled in recording settings.
 2. Open **Services**. If **Shell access** is not authorized, select **Connect** and
    accept Strike's own debugging prompt on the head unit. Approving your computer
-   earlier does not approve Strike's separate connection. Initial setup restarts
-   Strike once access and permissions are ready.
+   earlier does not approve Strike's separate connection.
 3. Open **Recordings → Settings**. Change **Mode** from **Off** to **Continuous**
    or **Driving only**. Choose **Storage**, **Storage limit**, and **Clip length**.
 4. Open **Services** and turn **Recorder** on.
 5. Check **Live** for the camera picture. Let a clip finish, then open it in
    **Recordings** to check playback and the selected storage.
 
-**Continuous** records whenever the car is on. **Driving only** also needs a
-confirmed driving state. Parked recording is configured separately below.
+**Continuous** records while the car is on. **Driving only** pauses in Park.
+Parked recording is configured separately below.
 
 <img src="../art/screenshots/recording-settings.webp" alt="Recording settings showing mode, quality, frame rate and storage" width="760">
 
 ## Turn on parked surveillance
 
 1. Open **Surveillance → Settings**.
-2. Enable **Watch the car when it is off**.
+2. Turn on **Surveillance on**.
 3. Choose **Smart** for person and vehicle events, or **Continuous** for recording
    throughout the armed period.
-4. Choose whether surveillance **Starts** on ignition off or locking, and select
-   its storage and storage limit.
+4. Under **Starts**, choose **On turn off** or **On lock**. **On lock** waits for the
+   car to lock after it is switched off, or one minute if the lock state is unavailable.
+5. Select its storage and storage limit.
 
-Keep **Recorder** enabled in **Services**. If the head unit has a **Disable
-Autostart** list, make sure Strike is not disabled there. In a list with that
-title, enabling the disable switch blocks autostart.
+Keep **Recorder** enabled in **Services**. If the car has an autostart list, turn
+Strike's switch off there: on that list the switch disables autostart, and every
+install turns it on again. While it is on, Strike cannot restart by itself after the
+car restarts while parked. The dashboard reminds you when this applies.
 
 Test a parked session on your own car before relying on it. Head-unit sleep,
 power cuts, ignition readings, and removable storage vary by firmware. See
-[recording while parked](../README.md#recording-while-parked) for how Smart and
-Continuous modes behave.
+[parked surveillance](usage.md#parked-surveillance) for how Smart and Continuous
+modes behave, and set **Battery protection** in **Settings**.
 
 <img src="../art/screenshots/surveillance-settings.webp" alt="Surveillance settings showing Smart and Continuous modes and arming controls" width="760">
 
@@ -137,7 +138,8 @@ Continuous modes behave.
 
 In the car, use **Settings → Updates** to check, download, and install a release.
 You can also download the newer official **Strike.apk** and repeat the same
-`install -r` command above.
+`install -r` command above. Recording pauses during installation, and Strike
+restarts afterward.
 
 The `-r` option replaces the installed app while keeping its app data. The new
 APK must use the same signing key as the installed version. Do not uninstall
@@ -156,11 +158,12 @@ settings, PIN, and browser access.
 | APK cannot be found | Check the download location and filename. Use a real `.apk`, not an `.apkm`, `.xapk`, ZIP, or HTML download page. |
 | `INSTALL_FAILED_UPDATE_INCOMPATIBLE` | The installed app and new APK use different signing keys. Confirm the APK's source before taking any action that could erase app data. |
 | Recording stays idle | Confirm **Mode** is not **Off**, **Recorder** is on, the selected storage is mounted, and the car state matches the recording or surveillance mode. |
-| Camera picture is missing or split | Review [camera compatibility and profiles](../README.md#compatibility). A profile for another vehicle is not a compatibility guarantee. |
+| Camera picture is missing or split | Review [compatibility](../README.md#compatibility) and [camera profiles](usage.md#camera-profiles). A profile for another vehicle is not a compatibility guarantee. |
 
-For an unresolved problem, include the car model, DiLink/Android version, Strike
-version, and exact error in a [bug report](https://github.com/UnrealSalty/Strike/issues)
-or [Discord](https://discord.gg/DTBZRgHX3s). Logs can be exported from **Services → Log → Export**;
+For an unresolved problem, create a **Problem and model report** in **Settings** and
+send it to Strike from the car. Then include the car model, DiLink/Android version,
+Strike version, and exact error in a [bug report](https://github.com/UnrealSalty/Strike/issues)
+or on [Discord](https://discord.gg/DTBZRgHX3s). Logs can be exported from **Services → Log → Export**;
 review them for personal details before sharing.
 
 The connection and installation commands follow Google's [ADB documentation](https://developer.android.com/tools/adb).

@@ -4,187 +4,166 @@
 
 # Your car. On watch.
 
-**Recording, parked surveillance and remote access for BYD.**
+**Dashcam, parked surveillance and live view for BYD.**
 
-Use your car's cameras to record drives and watch while parked.
-View live cameras and clips on the head unit, in a browser, or on your phone with Strike Connect.
+Strike runs on your BYD's head unit and uses the cameras and screen the car already has.
+It records your drives, watches the car while it is parked, and shows the cameras live on the head unit or in a browser.
+Footage stays on the car. No account or subscription.
 
-[![Latest car release](https://img.shields.io/github/v/release/UnrealSalty/Strike?style=flat-square&label=car%20release&color=2b6cff)](https://github.com/UnrealSalty/Strike/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/UnrealSalty/Strike?style=flat-square&label=release&color=2b6cff)](https://github.com/UnrealSalty/Strike/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/UnrealSalty/Strike/total?style=flat-square&label=downloads&color=2b6cff)](https://github.com/UnrealSalty/Strike/releases)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/DTBZRgHX3s)
 
-[**Car APK**](https://github.com/UnrealSalty/Strike/releases/latest) &nbsp;&middot;&nbsp; [**Install guide**](docs/installation.md) &nbsp;&middot;&nbsp; [**Strike Connect**](https://strikebyd.com/pair) &nbsp;&middot;&nbsp; [**Website**](https://strikebyd.com)
+[**Download**](https://strikebyd.com/download) &nbsp;&middot;&nbsp; [**Install guide**](https://strikebyd.com/install) &nbsp;&middot;&nbsp; [**Website**](https://strikebyd.com) &nbsp;&middot;&nbsp; [**Releases**](https://github.com/UnrealSalty/Strike/releases/latest)
 
-<img src="art/screenshots/dashboard.webp" alt="Strike car dashboard showing vehicle status, recording storage and the latest surveillance event" width="900">
+<img src="art/screenshots/dashboard.webp" alt="Strike dashboard on the head unit with battery, range, the latest surveillance clip, today's recordings and service status" width="900">
 
 </div>
 
-> **Release status:** The latest public car release is **v0.8**. The screenshots below preview **Strike 1.0** and **Strike Connect**, using sample data. Strike Connect is in testing; public iPhone, Google Play and Android APK downloads are **coming soon**. Check the [phone download page](https://strikebyd.com/pair) for availability.
+**Current release:** Strike 4.1.4, published 7 December 2026. Download `Strike.apk` from the
+[download page](https://strikebyd.com/download) or the [latest GitHub release](https://github.com/UnrealSalty/Strike/releases/latest).
+Screenshots show the Strike interface with sample data.
 
 ## Features
 
 | | What Strike does |
 | --- | --- |
-| **Recordings** | Record continuously when the car is on or only while driving. Choose clip length, quality, frame rate and optional cabin audio. |
-| **Surveillance** | Detect people and vehicles while parked, or record continuously through the armed period. Review events on a clip timeline and optionally show a red screen deterrent. |
-| **Live cameras** | Check the cameras in the car, browser or phone app. Choose a stream quality independently of recording quality. |
-| **Storage** | Save to internal storage, SD or USB. Set separate recording and surveillance limits, delete clips in batches, and rotate the oldest finished clips. |
-| **Phone access** | Pair without creating an account. View live cameras, play and save clips, receive alerts, and manage supported Strike settings. |
-| **Browser access** | Open the car's dashboard locally, through your Cloudflare domain, or through a zrok link. |
+| **Dashcam** | Records while the car is on, or only while driving. Choose clip length, quality, frame rate, H.264 or H.265, and optional cabin audio. |
+| **Parked surveillance** | **Smart** mode keeps clips of people and vehicles, starting a few seconds before each detection. **Continuous** mode records the whole time. It arms when the car is off, or when it is off and locked. |
+| **Live view** | On 360-camera cars, watch all four cameras at once or one at a time, on the head unit or in a browser. |
+| **Turn signal camera** | On DiLink 3 head units, the camera on the side you indicate appears in a window on the centre screen. |
+| **Battery protection** | Surveillance and remote access pause below a battery level you choose, or when the 12 V battery is low. |
+| **Analytics** | Your 12 V battery, battery level, stops, drives, clips and events over today, 7 days or 30 days. |
+| **Performance** | Scores how hard your recording settings make the head unit work while driving, and shows what costs the most. |
+| **Storage** | Internal storage, SD card or USB, with separate limits for recordings and surveillance. The oldest finished clips make room for new ones. |
+| **Browser access** | Open Strike on the local network, through your own Cloudflare domain, or through a zrok link, protected by a browser access code. |
+| **Updates and languages** | Install updates from **Settings > Updates**. The interface is available in 28 languages. |
 
-Recording and detection run on the car. Remote access is optional.
+Strike records and detects people and vehicles on the head unit. Remote access is optional.
 Strike is an independent project and is not affiliated with BYD.
-
-<a id="strike-connect-for-your-phone"></a>
-
-## Strike Connect
-
-The separate companion app for **iPhone and Android**. It connects to Strike 1.0
-through **Strike Services**. The app is named **Strike** on the phone.
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top"><img src="art/screenshots/connect/dashboard.webp" alt="Strike Connect car dashboard with connection status, battery, range and recording information" width="240"><br><b>Your car</b><br><sub>Connection, vehicle readings and today's recordings.</sub></td>
-<td width="33%" align="center" valign="top"><img src="art/screenshots/connect/live.webp" alt="Phone live camera view with camera selection and stream controls" width="240"><br><b>Live cameras</b><br><sub>Watch the car and choose a camera or stream quality.</sub></td>
-<td width="33%" align="center" valign="top"><img src="art/screenshots/connect/clips.webp" alt="Phone clip library with recordings, surveillance and saved clips" width="240"><br><b>Clips</b><br><sub>Recordings, surveillance and saved copies in one place.</sub></td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top"><img src="art/screenshots/connect/playback.webp" alt="Phone clip player with the camera picker and surveillance event timeline" width="240"><br><b>Playback</b><br><sub>Jump to an event, change the view and save the clip.</sub></td>
-<td width="33%" align="center" valign="top"><img src="art/screenshots/connect/notifications.webp" alt="Notification history showing person and vehicle detections and car activity" width="240"><br><b>Notifications</b><br><sub>Choose which activity and vehicle alerts you receive.</sub></td>
-<td width="33%" align="center" valign="top"><img src="art/screenshots/connect/services.webp" alt="Phone Services page with recorder, surveillance, shell access and remote access status" width="240"><br><b>Services</b><br><sub>Inspect services and manage supported controls.</sub></td>
-</tr>
-</table>
-
-<sub>Android interface previews with sample data. Camera images use a replayed frame.</sub>
-
-- **Keep clips on your phone.** Saved clips play offline, and can be exported to your gallery.
-- **Read the car's logs.** Refresh, copy or export logs from your phone. Fetched logs remain cached locally.
-- **Manage Strike remotely.** Recording and surveillance settings, BYD features, updates and model reports are available from the phone. Remote access itself is configured on the car.
-- **Use English or French.** Both languages are supported in the car and phone interfaces.
-
-**Pair a phone**
-
-1. In the car, open **Online > Strike Services > Pair a phone**.
-2. In the phone app, scan the QR code or enter its six-digit code.
-3. If you enter the code, check the matching four-digit verification number and approve the request on the car.
-
-Pairing codes expire. Open **Pair a phone** again when you need a fresh code.
-Live access needs the car awake and online. The phone app is not a way to wake a sleeping head unit.
-
-[**Strike Connect availability and downloads**](https://strikebyd.com/pair) &middot; [Pairing and remote-access guide](docs/usage.md#strike-connect)
 
 ## In the car
 
-The same dashboard, recordings and surveillance libraries are available on the head unit.
-
 <table>
 <tr>
-<td width="50%" valign="top"><img src="art/screenshots/live.webp" alt="Car live camera page with all four camera views and camera picker" width="440"><br><b>Live view</b><br><sub>Camera selection and connection information beside the feed.</sub></td>
-<td width="50%" valign="top"><img src="art/screenshots/recordings.webp" alt="Car recordings library showing drive and manual clips" width="440"><br><b>Recordings</b><br><sub>Browse finished clips and select several to delete.</sub></td>
+<td width="50%" valign="top"><img src="art/screenshots/live.webp" alt="Live page showing four 360 camera views beside the car connection details and the camera picker" width="440"><br><b>Live view</b><br><sub>All four cameras, with the camera picker and connection details beside the feed.</sub></td>
+<td width="50%" valign="top"><img src="art/screenshots/recordings.webp" alt="Recordings library with drive and manual clips grouped by day, with search and filters" width="440"><br><b>Recordings</b><br><sub>Drive and manual clips by day, with search, filters and batch delete.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="art/screenshots/surveillance.webp" alt="Car surveillance library showing person and vehicle events" width="440"><br><b>Surveillance</b><br><sub>Parked activity is kept separate from ordinary recordings.</sub></td>
-<td width="50%" valign="top"><img src="art/screenshots/daemons.webp" alt="Car Services page showing recorder, surveillance, remote access and logs" width="440"><br><b>Services</b><br><sub>Service state, controls and logs in one place.</sub></td>
+<td width="50%" valign="top"><img src="art/screenshots/playback.webp" alt="Surveillance clip player with a vehicle detection, playback controls and the All, Front, Right, Rear and Left camera picker" width="440"><br><b>Surveillance playback</b><br><sub>Each event shows what was detected. Watch every camera or just one.</sub></td>
+<td width="50%" valign="top"><img src="art/screenshots/analytics.webp" alt="Analytics page with the lowest 12 V reading for each day, battery level, battery protection events and parked stops" width="440"><br><b>Analytics</b><br><sub>12 V battery, battery level and parked stops over 7 days.</sub></td>
 </tr>
 </table>
 
+<sub>Strike 4.1 interface with sample data and a replayed camera frame. Readings, dates and clip sizes are not measurements.</sub>
+
 <a id="four-cameras-one-recording"></a>
 
-### Your car's cameras
+## Cameras
 
-On supported **360-camera vehicles**, Strike puts the four views into one clip.
-Choose the full mosaic or an individual camera during live view and playback.
+Strike has camera support for **DiLink 3, DiLink 4, DiLink 5 and DiLink 100** head units.
 
-**Rear-camera-only vehicles** use the available rear feed. Strike 1.0 includes
-rear-only detection and a **Rear camera only** profile; unavailable camera views stay disabled.
+- **Cars with 360 cameras:** Strike finds the 360 camera on its own from BYD's camera map and records the four views into one clip.
+  Choose all four or a single camera in live view and playback.
+- **Cars without 360 cameras:** the **Rear camera only** mode records the rear camera.
+  Automatic detection chooses it on cars that only report a rear camera.
+
 Camera equipment can differ between trims of the same model.
-
-Start with **Automatic** in **Settings > Debug > Camera profile**. Profile changes apply
-automatically in Strike 1.0, with a brief interruption while capture restarts.
-See [camera and firmware compatibility](#compatibility).
+Leave **Settings > Debug > Camera profile** on **Automatic** unless your head unit needs a specific profile.
+See [compatibility](#compatibility) for confirmed models.
 
 <a id="parked-not-blind"></a>
 
-## Recording while parked
+## Parked surveillance
 
-**Smart** watches for movement, checks for people and vehicles, and saves event
-clips with footage from before the detection. Recording continues for 20 seconds after the
-last detection, splitting long events into clips of approximately two minutes.
+**Smart** mode watches for movement, checks it for people and vehicles, and saves an event clip that starts
+5 seconds before the detection. It keeps recording for 20 seconds after the last detection and splits long
+events into clips of up to 2 minutes. **Proximity** sets how close a person or vehicle has to be.
 
-**Continuous** records throughout the armed period. Parked surveillance has its
-own storage, quality and frame-rate settings; surveillance clips do not contain cabin audio.
+**Continuous** mode records the whole time surveillance is armed. Surveillance has its own storage, quality
+and frame-rate settings, and its clips do not contain cabin audio.
 
-An optional **red screen deterrent** displays a message on the head unit.
-Surveillance uses power to keep the head unit and cameras awake. Battery use and
-parked operation depend on the vehicle, firmware, settings and storage.
+An optional **red screen** shows your own message on the head unit as a deterrent.
 
-[Surveillance setup and behaviour](docs/usage.md#parked-surveillance)
+Surveillance keeps the head unit and cameras awake, so it uses power. Battery use depends on the car,
+firmware and settings. **Battery protection** in **Settings** pauses surveillance and remote access below
+the battery level you choose, or when the 12 V battery is low, and resumes 2 % above that level.
+**Analytics** shows each pause and what each stop cost the battery.
 
 <a id="access-from-your-phone"></a>
 <a id="set-up-browser-access"></a>
 
-## Remote access
+## Browser access
 
-| Method | Use it for | Setup |
-| --- | --- | --- |
-| **Strike Services** | Strike Connect on iPhone or Android | Pair a phone from the car. Requires Strike 1.0. |
-| **Cloudflare** | Browser access through your own domain | Configure a tunnel and hostname on the car. |
-| **zrok** | Browser access through a public link | Configure zrok on the car. |
-| **Local network** | A browser on the same reachable network | Open the local address shown in Online. |
+Open **Remote access** on the car to reach Strike from a phone or computer browser.
 
-Choose one remote service at a time. Browser access uses the car's **Browser access**
-code; phone pairing uses Strike Services. These are separate from the optional in-car PIN.
+| Method | Use it for |
+| --- | --- |
+| **Local network** | A browser on a network that can reach the car. |
+| **Cloudflare** | Your own domain, through a Cloudflare tunnel. |
+| **zrok** | A public link, with no app to install. |
 
-Recordings are stored on the car. Strike Services uses a backend for pairing,
-connections and requested clip transfers; it does not provide a cloud video archive.
-Clips you save to your phone remain available offline.
+One remote service runs at a time. Each browser enters the car's **browser access code** once;
+regenerating the code signs the other browsers out. The code is separate from the optional in-car PIN.
 
-[**Remote-access instructions**](docs/usage.md#browser-access) &middot; [Privacy policy](https://strikebyd.com/privacy)
+Recordings stay on the car. Strike has no cloud video archive.
+The [browser access guide](docs/usage.md#browser-access) covers Cloudflare and zrok setup.
+
+<a id="strike-connect-for-your-phone"></a>
+
+**Strike Connect**, a phone app for iPhone and Android, is coming soon.
+The [download page](https://strikebyd.com/download) shows when it is available.
 
 ## Get started
 
-1. [Install the car APK through authorized ADB access](docs/installation.md).
-2. Open Strike, grant permissions, and authorize **Shell access** if prompted.
-3. In **Recordings > Settings**, choose a recording mode and storage. Turn **Recorder** on in **Services**.
-4. Configure **Surveillance > Settings** if you want parked recording.
-5. Set up **Online** for browser access, or pair Strike Connect when using Strike 1.0.
+1. Install `Strike.apk` on the head unit through ADB with the [install guide](https://strikebyd.com/install).
+   There is also an [installation video](https://www.youtube.com/watch?v=lWXKXK3n7y0).
+2. Open Strike, grant its permissions, and authorize **Shell access** when asked.
+3. In **Recordings > Settings**, choose when to record and where to store clips. Turn on **Recorder** in **Services**.
+4. Set up **Surveillance > Settings** for parked recording.
+5. Set up **Remote access** to open Strike from a browser.
 
-In the current public **v0.8** release, **Services** is named **Daemons** and Strike
-Connect is not supported. The installation guide explains the available release and setup steps.
-
-[**Full installation guide**](docs/installation.md) &middot; [Recording, storage and remote-access guide](docs/usage.md)
+To update, use **Settings > Updates** or install the new `Strike.apk` over your existing installation.
+Do not uninstall first: uninstalling or clearing app data resets access credentials.
 
 ## Compatibility
 
-The car app needs a **BYD head unit running Android 9 or newer**, **64-bit ARM**,
-compatible camera and vehicle-state interfaces, and authorized **ADB on port 5555**.
-Installing Strike does not enable ADB or add cameras the vehicle does not have.
+Strike needs a **BYD head unit running Android 9 or newer** on **64-bit ARM**, with compatible cameras
+and ignition readings, and local **ADB on port 5555**.
+Installing Strike does not turn on ADB or add cameras the car does not have.
 
-Strike 1.0 includes legacy/DiLink 3 and DiLink 4 camera paths. Compatibility
-depends on the head unit, firmware and camera equipment, not just a model name or
-DiLink label. **Atto 2 is the reference car tested by the maintainer**; other vehicles
-and firmware combinations need verification. Some units need an explicit camera profile.
+Owners have confirmed Strike on these BYD models:
 
-For camera problems, create a **Model report** under **Settings > Debug** and include
-it with your Strike version and logs in a [bug report](https://github.com/UnrealSalty/Strike/issues).
-A phone or emulator cannot verify the car's camera hardware.
+- Atto 2, with the 360 camera or rear camera only
+- Atto 3 (EVO)
+- Dolphin
+- Dolphin Surf
+- Seal
+- Sealion 7 (experimental while work continues)
+- Sealion 8
 
-## Guides and support
+Support depends on the head unit, firmware and camera system, not only the model name,
+so other models need testing first. If your car is not listed or a camera does not work,
+create a **Problem and model report** in **Settings** and send it to Strike from the car.
+It collects the head unit, firmware and camera details, never the VIN, location, account names or addresses.
+Then describe the problem in a [bug report](https://github.com/UnrealSalty/Strike/issues) or on [Discord](https://discord.gg/DTBZRgHX3s).
 
-- [Install and update Strike](docs/installation.md)
-- [Recording, surveillance and storage](docs/usage.md)
-- [Pair Strike Connect](docs/usage.md#strike-connect)
-- [Set up browser access](docs/usage.md#browser-access)
+## Help and support
+
+- [Install guide](https://strikebyd.com/install) and [installation video](https://www.youtube.com/watch?v=lWXKXK3n7y0)
+- [Install from a computer or phone with ADB](docs/installation.md)
+- [Recording, surveillance, browser access and camera profiles](docs/usage.md)
+- [Updates, PIN recovery and BYD features](docs/usage.md#updates-and-access-recovery)
+- [Downloads](https://strikebyd.com/download)
 - [Discord community](https://discord.gg/DTBZRgHX3s) and [bug reports](https://github.com/UnrealSalty/Strike/issues)
-- [Privacy policy](https://strikebyd.com/privacy)
+- [Privacy policy](https://strikebyd.com/privacy) and [terms of service](https://strikebyd.com/terms)
 - [Support development](https://buymeacoffee.com/unrealsalty)
 
-<a id="updates"></a>
-<a id="pin-recovery"></a>
-<a id="byd-features"></a>
+## License
 
-Update, PIN recovery and optional BYD-feature controls are covered in the
-[usage guide](docs/usage.md#updates-and-access-recovery).
+Strike is free to use, but it is not open source. It is licensed under the
+[PolyForm Strict License 1.0.0](LICENSE), which allows noncommercial use and does not allow
+redistribution or modified versions.
 
 ## Project and third-party components
 
