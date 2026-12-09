@@ -20,7 +20,8 @@ Footage stays on the car. No account or subscription.
 
 </div>
 
-**Current release:** Strike 4.1.4, published 7 December 2026. Download `Strike.apk` from the
+Strike for the car is at version 4 and is updated often. The newest release is always at
+https://github.com/UnrealSalty/Strike/releases/latest. Download `Strike.apk` from the
 [download page](https://strikebyd.com/download) or the [latest GitHub release](https://github.com/UnrealSalty/Strike/releases/latest).
 Screenshots show the Strike interface with sample data.
 
