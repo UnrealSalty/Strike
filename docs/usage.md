@@ -2,9 +2,10 @@
 
 [Install Strike](installation.md) &middot; [Back to the overview](../README.md)
 
-This guide describes Strike 4.1 on the car. Screenshots show the interface with sample data.
-Strike Connect, a phone app for iPhone and Android, is coming soon; the
-[download page](https://strikebyd.com/download) shows when it is available.
+This guide describes Strike 5 on the car. Screenshots show the interface with sample data.
+Strike Connect, the phone app, is free on the
+[App Store](https://apps.apple.com/us/app/strike-connect/id6835586586) for iPhone with iOS 15 or newer.
+The Android app is coming soon.
 
 ## Recording and storage
 
@@ -63,8 +64,11 @@ pauses surveillance and remote access while parked below the battery level you c
 or when the 12 V battery is low, and resumes 2 % above that level. The **Analytics**
 page shows each pause, the 12 V battery by day, and what each stop cost the battery.
 
-On DiLink 5 head units, the experimental **DiLink 5 parked keepalive** asks the vehicle
-network to stay awake while parked. It uses more battery, needs testing on your car,
+Electric DiLink 100 cars such as the Atto 3 EVO and Dolphin are asked to stay awake while
+surveillance runs, and asked again every 5 minutes if they refuse. On DiLink 5 cars such as
+the Sealion 7, the **Parked keep-awake** switch in **Surveillance** asks the car to stay awake
+while parked and lets go as soon as the car is switched on. It is off by default. While it runs,
+the car keeps talking to your key, so keep your keys away from the car. It uses the 12 V battery
 and pauses if the battery runs low.
 
 A sudden power cut can leave the clip being written incomplete. Test a parked
@@ -125,7 +129,7 @@ requires the relevant ignition or lock readings. A tunnel does not wake the head
 unit. The same Remote access control is also shown in Services.
 
 The **Strike Services** option on the Remote access page is for Strike Connect,
-which is coming soon.
+the phone app. [Pairing steps](https://strikebyd.com/pair) are on the website.
 
 <img src="../art/screenshots/online.webp" alt="Car Remote access page showing the remote services, a sample remote address, the local network address and the browser access code" width="850">
 
@@ -173,8 +177,10 @@ require authorized shell access; they do not operate vehicle locks, climate or d
 
 ### Updates
 
-Use **Settings > Updates** to check, download and install a car release, or use
+Use **Settings > Updates** on the car to check, download and install a car release, or use
 the same authorized `adb install -r` procedure in the [installation guide](installation.md).
+Updates install only from the car's screen. In a phone or computer browser, **Settings > Updates**
+shows the versions and can check for a new one.
 An update must be signed with the same key as the installed car app. Recording pauses
 during installation, and Strike restarts afterward.
 

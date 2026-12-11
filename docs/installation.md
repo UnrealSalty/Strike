@@ -95,24 +95,29 @@ only when the device is authorized and installation reports **`Success`**.
 
 ## Set up your first recording
 
-1. Open **Strike** on the car and grant its storage and microphone permissions.
-   Microphone permission alone does not start audio recording; **Cabin audio**
-   is controlled in recording settings.
-2. Open **Services**. If **Shell access** is not authorized, select **Connect** and
-   accept Strike's own debugging prompt on the head unit. Approving your computer
-   earlier does not approve Strike's separate connection.
-3. Open **Recordings → Settings**. Change **Mode** from **Off** to **Continuous**
-   or **Driving only**. Choose **Storage**, **Storage limit**, and **Clip length**.
-4. Open **Services** and turn **Recorder** on.
+A new install opens a step-by-step setup on the car. Every choice is saved as you tap it.
+
+1. Open **Strike** on the car and pick a language.
+2. Grant storage and microphone permissions. Microphone permission alone does not
+   start audio recording; **Cabin audio** is controlled in recording settings.
+3. At the USB debugging step, when the car asks **Allow USB debugging?**, tick
+   **Always allow from this computer** and allow it. Approving your computer earlier
+   does not approve Strike's separate connection.
+4. Choose storage, when to record, and picture and sound. The setup then asks about
+   parked surveillance and, on cars that have it, BYD's autostart list. It ends with
+   a last check and starts the recorder.
 5. Check **Live** for the camera picture. Let a clip finish, then open it in
    **Recordings** to check playback and the selected storage.
 
 **Continuous** records while the car is on. **Driving only** pauses in Park.
-Parked recording is configured separately below.
+To change these later, open **Recordings → Settings**. **Services** turns the
+**Recorder** on and off.
 
 <img src="../art/screenshots/recording-settings.webp" alt="Recording settings showing mode, quality, frame rate and storage" width="760">
 
 ## Turn on parked surveillance
+
+The setup asks about surveillance. To turn it on or change it later:
 
 1. Open **Surveillance → Settings**.
 2. Turn on **Surveillance on**.

@@ -20,7 +20,7 @@ Footage stays on the car. No account or subscription.
 
 </div>
 
-Strike for the car is at version 4 and is updated often. The newest release is always at
+Strike for the car is at version 5 and is updated often. The newest release is always at
 https://github.com/UnrealSalty/Strike/releases/latest. Download `Strike.apk` from the
 [download page](https://strikebyd.com/download) or the [latest GitHub release](https://github.com/UnrealSalty/Strike/releases/latest).
 Screenshots show the Strike interface with sample data.
@@ -87,7 +87,10 @@ and frame-rate settings, and its clips do not contain cabin audio.
 An optional **red screen** shows your own message on the head unit as a deterrent.
 
 Surveillance keeps the head unit and cameras awake, so it uses power. Battery use depends on the car,
-firmware and settings. **Battery protection** in **Settings** pauses surveillance and remote access below
+firmware and settings. Electric DiLink 100 cars such as the Atto 3 EVO and Dolphin are asked to stay awake
+while surveillance runs. On DiLink 5 cars such as the Sealion 7, the **Parked keep-awake** switch in
+**Surveillance** does the same. It is off by default, and while it runs the car keeps talking to your key,
+so keep your keys away from the car. **Battery protection** in **Settings** pauses surveillance and remote access below
 the battery level you choose, or when the 12 V battery is low, and resumes 2 % above that level.
 **Analytics** shows each pause and what each stop cost the battery.
 
@@ -120,10 +123,12 @@ The Android app is coming soon. [Pairing steps](https://strikebyd.com/pair) are 
 
 1. Install `Strike.apk` on the head unit through ADB with the [install guide](https://strikebyd.com/install).
    There is also an [installation video](https://www.youtube.com/watch?v=lWXKXK3n7y0).
-2. Open Strike, grant its permissions, and authorize **Shell access** when asked.
-3. In **Recordings > Settings**, choose when to record and where to store clips. Turn on **Recorder** in **Services**.
-4. Set up **Surveillance > Settings** for parked recording.
-5. Set up **Remote access** to open Strike from a browser.
+2. Open Strike on the car. A new install opens a step-by-step setup: language, storage and microphone
+   permissions, USB debugging, storage, when to record, picture and sound, surveillance and, on cars
+   that have it, BYD's autostart list.
+3. When the car asks **Allow USB debugging?**, tick **Always allow from this computer** and allow it.
+   The setup ends with a last check and starts the recorder.
+4. Set up **Remote access** to open Strike from a browser, or pair [Strike Connect](https://strikebyd.com/pair).
 
 To update, use **Settings > Updates** or install the new `Strike.apk` over your existing installation.
 Do not uninstall first: uninstalling or clearing app data resets access credentials.
