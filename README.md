@@ -172,11 +172,11 @@ redistribution or modified versions.
 
 This public repository hosts official car releases, documentation, screenshots
 and issue reports. Application development is maintained in a private repository.
-The [AI detector source snapshot](ai/README.md) documents the published detector
-implementation, model and build notes; its scope is explained there.
 
 Third-party components retain their upstream licenses:
 
 - Camera capture helper, MIT. See [the notice](licenses/fast_cam.txt).
-- Person and vehicle detection model from [Ultralytics YOLO](https://github.com/ultralytics/ultralytics), AGPL-3.0. See [the detector source snapshot](ai/README.md).
+- [TensorFlow Lite](https://github.com/tensorflow/tensorflow), Apache-2.0. See [the license](licenses/tensorflow-lite.txt).
+- [WebRTC](https://webrtc.org/), BSD-3-Clause. See [the notices](licenses/webrtc-notices.md).
+- OkHttp, Okio, ZXing, dadb, AndroidX and the Kotlin libraries, Apache-2.0. See [the license](licenses/apache-2.0.txt).
 - [Cloudflare connector notices](licenses/cloudflared-notices.txt) and [zrok notices](licenses/zrok-notices.txt).
