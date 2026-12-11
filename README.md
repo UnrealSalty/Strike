@@ -141,6 +141,8 @@ Owners have confirmed Strike on these BYD models:
 - Dolphin
 - Dolphin Surf
 - Seal
+- Seal 6
+- Seal 6 Touring
 - Seal U
 - Sealion 7 (experimental while work continues)
 - Sealion 8
