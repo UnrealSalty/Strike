@@ -177,6 +177,6 @@ implementation, model and build notes; its scope is explained there.
 
 Third-party components retain their upstream licenses:
 
-- Camera capture helper and car graphic, MIT. See [the notice](licenses/fast_cam.txt).
+- Camera capture helper, MIT. See [the notice](licenses/fast_cam.txt).
 - Person and vehicle detection model from [Ultralytics YOLO](https://github.com/ultralytics/ultralytics), AGPL-3.0. See [the detector source snapshot](ai/README.md).
 - [Cloudflare connector notices](licenses/cloudflared-notices.txt) and [zrok notices](licenses/zrok-notices.txt).
