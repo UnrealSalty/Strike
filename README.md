@@ -175,7 +175,6 @@ and issue reports. Application development is maintained in a private repository
 
 Third-party components retain their upstream licenses:
 
-- Camera capture helper, MIT. See [the notice](licenses/fast_cam.txt).
 - [TensorFlow Lite](https://github.com/tensorflow/tensorflow), Apache-2.0. See [the license](licenses/tensorflow-lite.txt).
 - [WebRTC](https://webrtc.org/), BSD-3-Clause. See [the notices](licenses/webrtc-notices.md).
 - OkHttp, Okio, ZXing, dadb, AndroidX and the Kotlin libraries, Apache-2.0. See [the license](licenses/apache-2.0.txt).
