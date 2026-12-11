@@ -164,9 +164,9 @@ Then describe the problem in a [bug report](https://github.com/UnrealSalty/Strik
 
 ## License
 
-Strike is free to use, but it is not open source. It is licensed under the
-[PolyForm Strict License 1.0.0](LICENSE), which allows noncommercial use and does not allow
-redistribution or modified versions.
+Strike is free to use, but it is not open source. All rights are reserved. Its use is governed by
+the [Strike End User License Agreement](EULA.md), which does not allow changes, reverse engineering,
+redistribution or commercial use.
 
 ## Project and third-party components
 
