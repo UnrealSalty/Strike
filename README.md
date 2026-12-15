@@ -149,7 +149,7 @@ Owners have confirmed Strike on these BYD models:
 - Seal 6
 - Seal 6 Touring
 - Seal U
-- Sealion 7 (experimental while work continues)
+- Sealion 7
 - Sealion 8
 
 Support depends on the head unit, firmware and camera system, not only the model name,
