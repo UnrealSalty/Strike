@@ -3,9 +3,9 @@
 [Install Strike](installation.md) &middot; [Back to the overview](../README.md)
 
 This guide describes Strike 5 on the car. Screenshots show the interface with sample data.
-Strike Connect, the phone app, is free on the
-[App Store](https://apps.apple.com/us/app/strike-connect/id6835586586) for iPhone with iOS 15 or newer.
-The Android app is coming soon.
+Strike Connect, the phone app, is on the
+[App Store](https://apps.apple.com/us/app/strike-connect/id6835586586) for iPhone with iOS 15 or newer, sold separately,
+and on [Google Play](https://play.google.com/store/apps/details?id=com.strikebyd.connect) for Android 7 or newer.
 
 ## Recording and storage
 

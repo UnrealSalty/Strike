@@ -115,9 +115,10 @@ The [browser access guide](docs/usage.md#browser-access) covers Cloudflare and z
 
 <a id="strike-connect-for-your-phone"></a>
 
-**Strike Connect**, the phone app, is free on the
-[App Store](https://apps.apple.com/us/app/strike-connect/id6835586586) for iPhone with iOS 15 or newer.
-The Android app is coming soon. [Pairing steps](https://strikebyd.com/pair) are on the website.
+**Strike Connect**, the phone app, is on the
+[App Store](https://apps.apple.com/us/app/strike-connect/id6835586586) for iPhone with iOS 15 or newer, sold separately,
+and on [Google Play](https://play.google.com/store/apps/details?id=com.strikebyd.connect) for Android 7 or newer.
+[Pairing steps](https://strikebyd.com/pair) are on the website.
 
 ## Get started
 
