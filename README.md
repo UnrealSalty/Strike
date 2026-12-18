@@ -151,6 +151,7 @@ Owners have confirmed Strike on these BYD models:
 - Seal U
 - Sealion 7
 - Sealion 8
+- Shark (listed as **Shark 6** under **Camera profile**)
 
 Support depends on the head unit, firmware and camera system, not only the model name,
 so other models need testing first. If your car is not listed or a camera does not work,
