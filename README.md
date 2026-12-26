@@ -62,7 +62,7 @@ Strike is an independent project and is not affiliated with BYD.
 
 ## Cameras
 
-Strike has camera support for **DiLink 3, DiLink 4, DiLink 5 and DiLink 100** head units.
+Strike supports cameras on **DiLink 3, 4, 5, 100 and 300** head units.
 
 - **Cars with 360 cameras:** Strike finds the 360 camera on its own from BYD's camera map and records the four views into one clip.
   Choose all four or a single camera in live view and playback.
@@ -140,7 +140,7 @@ Strike needs a **BYD head unit running Android 9 or newer** on **64-bit ARM**, w
 and ignition readings, and local **ADB on port 5555**.
 Installing Strike does not turn on ADB or add cameras the car does not have.
 
-Owners have confirmed Strike on these BYD models:
+Owners have confirmed Strike on these models.
 
 - Atto 2, with the 360 camera or rear camera only
 - Atto 3 (EVO)
@@ -153,9 +153,10 @@ Owners have confirmed Strike on these BYD models:
 - Sealion 7
 - Sealion 8
 - Shark (listed as **Shark 6** under **Camera profile**)
+- [Denza Z9 GT](https://strikebyd.com/compatibility#car-denza-z9-gt) with DiLink 300 and 360° cameras
 
-Support depends on the head unit, firmware and camera system, not only the model name,
-so other models need testing first. If your car is not listed or a camera does not work,
+Compare your firmware and camera setup in the [compatibility table](https://strikebyd.com/compatibility).
+It lists parked surveillance results by firmware. If your car is not listed or a camera does not work,
 create a **Problem and model report** in **Settings** and send it to Strike from the car.
 It collects the head unit, firmware and camera details, never the VIN, location, account names or addresses.
 Then describe the problem in a [bug report](https://github.com/UnrealSalty/Strike/issues) or on [Discord](https://discord.gg/DTBZRgHX3s).

@@ -135,7 +135,7 @@ the phone app. [Pairing steps](https://strikebyd.com/pair) are on the website.
 
 ## Camera profiles
 
-Strike has camera support for **DiLink 3, DiLink 4, DiLink 5 and DiLink 100** head units.
+Strike supports cameras on **DiLink 3, 4, 5, 100 and 300** head units.
 Start with **Automatic** in **Settings > Debug > Camera profile**.
 
 - On cars with 360 cameras, Strike finds the 360 camera on its own from BYD's camera map
@@ -147,8 +147,8 @@ Start with **Automatic** in **Settings > Debug > Camera profile**.
 
 Vehicle trims can have different camera equipment even when their model names match.
 Some head units need a specific profile. A profile's presence does not establish
-compatibility with every head unit or firmware; see
-[compatibility](../README.md#compatibility) for the models owners have confirmed.
+compatibility with every head unit or firmware. Check the [confirmed models](../README.md#compatibility)
+and [compare firmware and camera setups](https://strikebyd.com/compatibility).
 
 Changing the camera profile restarts capture on its own; you do not need to toggle
 Recorder. Expect a brief interruption to recording and live view.
