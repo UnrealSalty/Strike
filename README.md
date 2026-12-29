@@ -139,6 +139,8 @@ Do not uninstall first: uninstalling or clearing app data resets access credenti
 Strike needs a **BYD head unit running Android 9 or newer** on **64-bit ARM**, with compatible cameras
 and ignition readings, and local **ADB on port 5555**.
 Installing Strike does not turn on ADB or add cameras the car does not have.
+If ADB is locked, [check your head unit](https://strikebyd.com/unlock#check-title) before ordering a
+remote unlock (USD 60). Assisted installation of Strike is optional and costs USD 50 extra.
 
 Owners have confirmed Strike on these models.
 

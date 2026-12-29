@@ -18,8 +18,10 @@ network-capable ADB client. The [website's install guide](https://strikebyd.com/
   APK asset, not the source-code ZIP or TAR archive.
 
 **ADB access must already be enabled on the head unit.** Installing Strike does
-not unlock it. If access is locked, see [Strike's ADB access help](https://strikebyd.com/unlock).
-The available method depends on the head unit and firmware.
+not unlock it. If access is locked, [check your head unit](https://strikebyd.com/unlock#check-title)
+before ordering a [remote ADB unlock](https://strikebyd.com/unlock) for USD 60. You can install
+Strike yourself for free or add assisted installation for USD 50 (USD 110 total). With that
+option, Strike Staff guide you through the steps in chat after the unlock.
 
 ADB means Android Debug Bridge: the tool used here to connect to the head unit
 and install the APK. Google provides it in [SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools);
